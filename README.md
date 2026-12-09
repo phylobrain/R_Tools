@@ -12,6 +12,7 @@ This repository contains tools for working with R (v4.5.2) in RStudio (v0.18.0),
   - *garnett_automatic_annotations_tool.R*: Build, train and classifier a Garnett regression-based classifier with a marker file for automation of single-cell annotations. 
   - *monocle2_pseudotime_tool.R*: Pseudotime trajectory analysis for single-cell RNA sequencing data previously processed and annotated with Seurat using Monocle 2 package version (v2.38.0).
   - *monocle3_tool.R*: Pseudotime trajectory analysis with the latest version of Monocle package: monocle3 (v1.4.27).
+  - *scAutoTune_tool.R*: script following the automatizing tool for paramter optimization on HVG number, PC and resolution election proposed in [Sun and Pezaris 2026](10.1016/j.xpro.2026.104730).
   - *seurat_QualityControl_tool.R*: Visualization options and filtering estrategies for optimal QC threshold election.
   - *seurat_biomart_orthology_tool.R*: One to one orthologue extraction and filtering for cross-species comparations using the `biomaRt`package (v2.66.2) with [Ensembl](https://www.ensembl.org/index.html) gene annotations.
   - *seurat_integration_tool.R*: Dataset integration using Seurat anchor based integration method.
@@ -34,6 +35,7 @@ This repository contains tools for working with R (v4.5.2) in RStudio (v0.18.0),
 - `biomaRt` (v2.66.2): [Durnick, S., *et al.*, (2005)](https://doi.org/10.1093/bioinformatics/bti525), [Durnick, S., *et al.*, (2009)](https://doi.org/10.1038/nprot.2009.97) & [Bioconductor Package](https://doi.org/doi:10.18129/B9.bioc.biomaRt)
 - `clustree`(v0.5.1): [Zappia, L. & Oshlack, A., (2018)](https://doi.org/10.1093/gigascience/giy083)
 - `garnett` (v0.1.24): [Pliner, H. A. *et al.*, (2019)](https://doi.org/10.1038/s41592-019-0535-3)
+- `scAutoTune` (v0.0.0.9000): [Sun and Pezaris 2026](10.1016/j.xpro.2026.104730), [Sun *et al* 2026](https://link.springer.com/article/10.1007/s12035-025-05361-y) & [scAutoTune GitHub repository](https://github.com/shihaisun-scott/scAutoTune)
 
 ### General R language packages
 
