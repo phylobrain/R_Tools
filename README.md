@@ -6,6 +6,7 @@ This repository contains tools for working with R (v4.5.2) in RStudio (v0.18.0),
 
 - **general**: General tools for data analysis in R.
   - *downsampling_tool.R*: Stratified downsampling without replacement mantaining the proportions for a given variable.
+  - *seurat2anndata_tool.R*:
     
 - **single-cell**: Contains tools for single-cell RNA sequencing analysis, mainly based on [Seurat](https://satijalab.org/seurat/) pipeline.
   - *clustree_tool.R*: Cluster resolution analysis over Seurat clustered objects using the `clustree` package (v0.5.1).
